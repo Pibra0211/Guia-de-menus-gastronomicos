@@ -1,1 +1,4 @@
 # Menu comida japonesa
+
+## descripcion
+la cocina y comida japonesa es famosa por usar cualquier tipo de animales en sus preparaciones, al ser preparada de esta manera es perfecta para los turistas que se deleitan con las preparaciones raras o exoticas.
