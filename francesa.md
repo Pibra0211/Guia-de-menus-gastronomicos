@@ -12,3 +12,7 @@ la comida francesa es conocida por su sofisticación y técnicas culinarias refi
 - Vino tinto Bordeaux.
 - Champagne.
 - Pastis como aperitivo.
+
+## Consejos
+- Utiliza ingredientes frescos y de temporada para resaltar los sabores.
+- Acompaña los platos con pan francés recién horneado para una experiencia completa.
