@@ -7,3 +7,8 @@ La cocina india es conocida por su diversidad de sabores, especias y técnicas d
 - **Chicken Tikka Masala**: Pollo marinado en yogur y especias, cocido en una salsa cremosa de tomate.
 - **Biryani**: Arroz aromático cocido con carne, verduras y especias.
 - **Palak Paneer**: Queso fresco cocido en una salsa de espinacas y especias.
+
+## Bebidas Recomendadas
+- Lassi de mango.
+- Chai (té especiado).
+- Agua de coco.
