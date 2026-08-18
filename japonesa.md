@@ -11,3 +11,8 @@ la cocina y comida japonesa es famosa por usar cualquier tipo de animales en sus
 ## Bebidas Recomendadas
 - Sake.
 - Té verde. 
+
+
+## Consejos
+- usar ingrediemtes frescos y animales que no sean peligrosos para la salud.
+- si el cliente no es fan de lo inusual no es recomendado algun plato exotico.
