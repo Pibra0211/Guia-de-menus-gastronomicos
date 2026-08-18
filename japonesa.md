@@ -8,3 +8,6 @@ la cocina y comida japonesa es famosa por usar cualquier tipo de animales en sus
 - **arroz chino**: 
 - **Ramen**.
 
+## Bebidas Recomendadas
+- Sake.
+- Té verde. 
