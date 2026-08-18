@@ -12,3 +12,8 @@ la cocina y comida mexicana es famosa por usar mucho picate en la preparacion de
 - aguas frescas.
 - Agua con gas.
 - agua de jamaica con sabor a tamarindo.
+
+## Consejos
+- Usa ingredientes picantes para mejores resultados.
+- advertir del nivel de picante a los clientes.
+
