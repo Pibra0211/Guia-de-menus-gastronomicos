@@ -12,3 +12,7 @@ La cocina india es conocida por su diversidad de sabores, especias y técnicas d
 - Lassi de mango.
 - Chai (té especiado).
 - Agua de coco.
+
+## Consejos
+- Ajusta el nivel de picante según tu preferencia.
+- Sirve con naan o roti para complementar los sabores.
