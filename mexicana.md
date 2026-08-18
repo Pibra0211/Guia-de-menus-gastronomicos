@@ -7,3 +7,8 @@ la cocina y comida mexicana es famosa por usar mucho picate en la preparacion de
 - **tacos**: Masa rellena de cortes finos de carne o cerdo acompañada de pico de gallo
 - **burritos**: un burrito es mas grande y compacto que un taco, en donde tambien va relleno
 - **enchiladas**
+
+## Bebidas Recomendadas
+- aguas frescas.
+- Agua con gas.
+- agua de jamaica con sabor a tamarindo.
