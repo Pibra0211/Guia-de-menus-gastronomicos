@@ -7,3 +7,8 @@ la comida francesa es conocida por su sofisticación y técnicas culinarias refi
 - **Coq au Vin**: Pollo cocido lentamente en vino tinto con champiñones y cebollas.
 - **Ratatouille**: Guiso de verduras provenzal, incluyendo berenjenas, calabacines y pimientos.
 - **Bouillabaisse**: Sopa de pescado tradicional de Marsella, con mariscos y hierbas aromáticas.
+
+## Bebidas Recomendadas
+- Vino tinto Bordeaux.
+- Champagne.
+- Pastis como aperitivo.
