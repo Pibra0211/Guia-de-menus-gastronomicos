@@ -11,3 +11,6 @@ la comida china es bastante exotica
 ## Bebidas Recomendadas 
 - Té verde.
 - Sake.
+
+## Consejos
+- Usa salsa de soja para realzar los sabores.
